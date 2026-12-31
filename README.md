@@ -27,10 +27,12 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 ## Union-Find
 |  |
