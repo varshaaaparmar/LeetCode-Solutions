@@ -28,6 +28,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
@@ -54,4 +55,20 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 | ------- |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
