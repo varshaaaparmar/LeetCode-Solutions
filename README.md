@@ -21,3 +21,19 @@ This repository serves as a record of my problem-solving practice, covering diff
 
 ## Purpose
 To strengthen problem-solving skills, improve algorithmic thinking, and maintain a record of my coding practice.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+## Hash Table
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+<!---LeetCode Topics End-->
