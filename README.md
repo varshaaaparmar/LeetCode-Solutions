@@ -54,11 +54,13 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
+| [0151-reverse-words-in-a-string](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0151-reverse-words-in-a-string](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
