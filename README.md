@@ -37,6 +37,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
@@ -54,6 +55,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
@@ -79,4 +81,8 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
