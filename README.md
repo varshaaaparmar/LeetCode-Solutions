@@ -32,6 +32,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 | [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0134-gas-station](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0134-gas-station) |
 | [0217-contains-duplicate](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -88,4 +89,8 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 | ------- |
 | [0012-integer-to-roman](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+## Greedy
+|  |
+| ------- |
+| [0134-gas-station](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0134-gas-station) |
 <!---LeetCode Topics End-->
