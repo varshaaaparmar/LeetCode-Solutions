@@ -28,6 +28,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -53,6 +54,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0242-valid-anagram) |
@@ -73,4 +75,8 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
