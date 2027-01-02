@@ -30,6 +30,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 | [0001-two-sum](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0134-gas-station) |
@@ -80,6 +81,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0392-is-subsequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Stack
 |  |
@@ -101,6 +103,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0134-gas-station](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0134-gas-station) |
 ## Sliding Window
 |  |
