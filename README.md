@@ -34,6 +34,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 | [0128-longest-consecutive-sequence](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0134-gas-station) |
 | [0217-contains-duplicate](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0274-h-index](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0274-h-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,6 +56,7 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 | [0049-group-anagrams](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0274-h-index](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0274-h-index) |
 ## String
 |  |
 | ------- |
@@ -101,4 +103,8 @@ To strengthen problem-solving skills, improve algorithmic thinking, and maintain
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/varshaaaparmar/LeetCode-Solutions/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
